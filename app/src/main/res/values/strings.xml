@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Opticals</string>
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID</string>
+    <string name="profile_photo">profile pic\n</string>
+    <string name="app_logo">app logo</string>
+    <string name="welcome_to_aa_opticals">Welcome to AA Opticals</string>
+    <string name="username">Username</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="don_t_have_an_account_sign_up">Don\'t have an account? Sign Up</string>
+    <string name="skip_login">Skip Login</string>
+    <string name="premium_vision_just_a_login_away">Premium vision, Just a login away</string>
+    <string name="your_name">Your Name</string>
+    <string name="emaill">Email</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="confirm_order">Confirm Order</string>
+    <string name="banner">banner\n</string>
+    <string name="banner_desc">banner_des\n</string>
+
+
+</resources>

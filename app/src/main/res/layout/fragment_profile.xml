@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:padding="24dp"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Profile Image -->
+        <ImageView
+            android:id="@+id/profileImage"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="40dp"
+            android:src="@drawable/ic_placeholder"
+            android:background="@drawable/bg_profile_circle"
+            android:scaleType="centerCrop"
+            android:contentDescription="Profile Photo" />
+
+        <!-- Name -->
+        <TextView
+            android:id="@+id/userName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Name"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/textPrimary"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/poppins_medium" />
+
+        <!-- Email -->
+        <TextView
+            android:id="@+id/userEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="user@example.com"
+            android:textSize="14sp"
+            android:textColor="@color/textSecondary"
+            android:layout_marginTop="4dp"
+            android:fontFamily="@font/poppins_regular" />
+
+        <!-- Edit Profile -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/editProfileBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Edit Profile"
+            android:textAllCaps="false"
+            android:layout_marginTop="24dp"
+            android:textColor="@android:color/white"
+            app:cornerRadius="12dp"
+            android:fontFamily="@font/poppins_medium"
+            android:backgroundTint="@color/greenPrimary" />
+
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnManageOrders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Orders"
+            android:textAllCaps="false"
+            android:layout_marginTop="24dp"
+            android:textColor="@android:color/white"
+            app:cornerRadius="12dp"
+            android:fontFamily="@font/poppins_medium"
+            android:backgroundTint="@color/greenPrimary" />
+
+
+        <!-- Logout Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/logoutBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:textAllCaps="false"
+            android:layout_marginTop="16dp"
+            android:textColor="@color/greenPrimary"
+            android:backgroundTint="@android:color/transparent"
+            app:strokeColor="@color/greenPrimary"
+            app:strokeWidth="1dp"
+            app:cornerRadius="12dp"
+            android:fontFamily="@font/poppins_medium" />
+    </LinearLayout>
+</ScrollView>

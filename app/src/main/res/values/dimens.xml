@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Grid item spacing -->
+    <dimen name="grid_spacing">12dp</dimen>
+
+    <!-- You can also define text sizes, padding etc. -->
+    <dimen name="category_icon_size">72dp</dimen>
+    <dimen name="card_corner_radius">24dp</dimen>
+</resources>

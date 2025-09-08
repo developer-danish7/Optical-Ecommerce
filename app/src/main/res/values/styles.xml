@@ -1,0 +1,30 @@
+<resources>
+
+    <!-- Collapsed Toolbar Title Style -->
+    <style name="ToolbarCollapsedText" parent="TextAppearance.Widget.AppCompat.Toolbar.Title">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+
+    <!-- Expanded Toolbar Title Style -->
+    <style name="ToolbarExpandedText" parent="TextAppearance.AppCompat.Large">
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+    </style>
+
+    <style name="RoundedImage">
+        <item name="cornerSize">50%</item>
+    </style>
+
+        <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
+            <!-- Customize global colors if needed -->
+            <item name="colorPrimary">@color/primary</item>
+            <item name="colorOnPrimary">@color/white</item>
+        </style>
+
+
+
+
+</resources>

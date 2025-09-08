@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <color name="primary">#10B981</color>
+        <color name="primary_variant">#047857</color>
+
+        <!-- Secondary / Accent -->
+        <color name="secondary">#F59E0B</color>
+
+        <!-- Backgrounds -->
+        <color name="background">#F0FDF4</color>
+        <color name="surface">#FFFFFF</color>
+
+        <!-- Text -->
+        <color name="text_primary">#1F2937</color>
+        <color name="text_secondary">#6B7280</color>
+
+        <!-- Border / Divider -->
+        <color name="divider">#D1FAE5</color>
+
+        <!-- Button -->
+        <color name="button_text">#FFFFFF</color>
+        <color name="ripple_light">#4427ae60</color>
+
+        <color name="textPrimary">#212121</color>
+        <color name="textSecondary">#757575</color>
+        <color name="greenPrimary">#2E7D32</color>
+        <color name="black">#1C1C1C</color>
+
+        <color name="buttonPrimary">#4CAF50</color>        <!-- Calm green -->
+        <color name="successGreen">#388E3C</color>         <!-- Strong green -->
+        <color name="errorRed">#F44336</color>
+        <color name="white">#FFFFFF</color>
+        <color name="gray_light">#B0B0B0</color>
+        <color name="gray_dark">#4E4E4E</color><!-- Light neutral gray -->
+        <color name="green_ripple">#3304AA6D</color>
+        <color name="nav_active">#4CAF50</color> <!-- or your preferred green/accent tone -->
+        <color name="teal_700">#018786</color>
+
+
+</resources>
+
